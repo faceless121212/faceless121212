@@ -67,11 +67,11 @@ Shipping AI features in TrackaAI and Sippa. Open to product and product-engineer
 #### Latest
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/faceless121212/Sippa/pull/6) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
-2. 💪 Opened PR [#6](https://github.com/faceless121212/Sippa/pull/6) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
-3. 🎉 Merged PR [#5](https://github.com/faceless121212/Sippa/pull/5) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
-4. 💪 Opened PR [#5](https://github.com/faceless121212/Sippa/pull/5) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
-5. 🎉 Merged PR [#4](https://github.com/faceless121212/Sippa/pull/4) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
+1. 💪 Opened PR [#8](https://github.com/faceless121212/Sippa/pull/8) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
+2. 🎉 Merged PR [#7](https://github.com/faceless121212/Sippa/pull/7) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
+3. 💪 Opened PR [#7](https://github.com/faceless121212/Sippa/pull/7) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
+4. 🎉 Merged PR [#6](https://github.com/faceless121212/Sippa/pull/6) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
+5. 💪 Opened PR [#6](https://github.com/faceless121212/Sippa/pull/6) in [faceless121212/Sippa](https://github.com/faceless121212/Sippa)
 <!--END_SECTION:activity-->
 
 ### Writing
